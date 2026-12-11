@@ -22,7 +22,8 @@ about this policy or your data at **[contact email]**.
   between your devices.
 - We use Google Firebase to run the app: sign-in, data storage, and app usage analytics.
 - We don't sell your information, and we don't show ads.
-- You can ask us to delete your account and all of its data at any time.
+- You can delete your account and all of its data at any time, from the app's Account
+  page.
 
 ## Information we collect
 
@@ -142,8 +143,9 @@ Addendum.
 ## How long we keep information
 
 - **Account information, spaces, tasks and settings** are kept while you have an account.
-  Tasks you delete in the app are removed from our database. When your account is deleted,
-  we delete its data within [30] days.
+  Tasks you delete in the app are removed from our database. When you delete your account
+  in the app, its data is deleted immediately. If you ask us by email, we delete it within
+  [30] days.
 - **Analytics data** is kept for [2 / 14] months, then deleted automatically, in line with
   our Google Analytics data retention setting.
 - Backups or logs held by our providers may keep information for a limited further period
@@ -151,11 +153,32 @@ Addendum.
 
 ## Deleting your account
 
-[You can delete your account and all of its data in the app under **Account → Delete
-account**.] Until that option is available, you can ask us to delete your account by
-emailing **[contact email]** from the email address on your account, or by following the
-steps at [account deletion URL]. We will delete your account, spaces, tasks and settings,
-and confirm when this is done.
+You can delete your account at any time in the app:
+
+1. Open the **Account** page.
+2. Tap **Delete Account** at the bottom of the page.
+3. Confirm it's you: enter your password, or, if you signed up with Google, sign in with
+   Google again.
+
+This immediately and permanently deletes:
+
+- every space you own and all of its tasks;
+- your settings and profile;
+- your Doto login (your email address, display name and password), and Doto's connection
+  to your Google account if you used Sign in with Google.
+
+This can't be undone. If deletion can't finish (for example because you're offline),
+nothing is deleted and your account stays as it was, so you can try again.
+
+If you can no longer use the app, you can ask us to delete your account instead by
+emailing **[contact email]** from the email address on your account. See
+[Delete your Doto account](account-deletion.html) for details. We will delete your account
+and its data within [30] days and confirm when it's done.
+
+Analytics data is not linked to your account, so it isn't deleted along with your
+account. It expires automatically as described in
+[How long we keep information](#how-long-we-keep-information). Uninstalling the app stops
+any further analytics collection.
 
 ## Your rights
 
@@ -164,7 +187,8 @@ Depending on where you live, you may have the right to:
 - access the information we hold about you and get a copy of it;
 - correct inaccurate information (you can change your display name and email address in the
   app under **Account**);
-- have your information deleted;
+- have your information deleted (you can do this yourself in the app, see
+  [Deleting your account](#deleting-your-account));
 - object to or restrict how we use it, including for analytics;
 - receive your information in a portable format;
 - withdraw consent, where we rely on it.
