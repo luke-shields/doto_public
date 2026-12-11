@@ -4,17 +4,14 @@ title: Doto Privacy Policy
 
 # Doto Privacy Policy
 
-> **DRAFT — not yet published.** Items in `[square brackets]` need to be filled in or
-> confirmed before this goes live.
-
-**Effective date:** [DD Month YYYY]
+**Effective date:** 11 December 2026
 
 This Privacy Policy explains what information the Doto app ("Doto", "we", "us") collects,
 how it is used, who it is shared with, and the choices you have. It applies to the Doto apps
-for Android and iOS [and the Doto web app at [URL], if offered].
+for Android and iOS.
 
-Doto is provided by [Your name or business name], [town/city, country]. You can contact us
-about this policy or your data at **[contact email]**.
+Doto is provided by Luke Shields, United Kingdom. You can contact us
+about this policy or your data at **hello@dotodesigns.co.uk**.
 
 ## Summary
 
@@ -67,7 +64,6 @@ collects information about how the app is used, including:
   how long they last, screens viewed, and app crashes or errors reported by the operating
   system;
 - on Android, your device's advertising ID, where your device settings allow it.
-  [Remove this item if advertising ID collection is turned off in the app.]
 
 We don't send the contents of your tasks or spaces, or your email address, to Google
 Analytics. We use analytics only to understand how Doto is used and to improve it.
@@ -110,8 +106,7 @@ others' advertising.
 - **Performance of a contract:** to provide your account and the app's features,
   including storing and syncing your tasks and sending account emails.
 - **Legitimate interests:** to understand and improve how Doto is used (analytics) and to
-  keep the service secure. [Or, if you add an analytics consent prompt: **Consent**, which
-  you can withdraw at any time.]
+  keep the service secure. You can object to this at any time by contacting us.
 - **Legal obligation:** where we must keep or disclose information by law.
 
 ## Who we share information with
@@ -122,7 +117,7 @@ We share information only with service providers who process it on our behalf to
 | --- | --- | --- |
 | Google LLC / Google Ireland Ltd — Firebase Authentication | Accounts and sign-in, account emails | Email address, display name, password hash, user ID, sign-in provider |
 | Google — Cloud Firestore | Storing and syncing your data | Spaces, tasks, settings, user ID |
-| Google — Google Analytics for Firebase | Usage analytics | App instance ID, device and usage information, approximate location[, advertising ID on Android] |
+| Google — Google Analytics for Firebase | Usage analytics | App instance ID, device and usage information, approximate location, advertising ID (Android) |
 | Google — Sign in with Google (optional) | Signing in with your Google account | Name, email address, Google account ID |
 
 You can read how Google handles data at
@@ -135,7 +130,7 @@ policy will continue to apply to your information.
 ## International transfers
 
 Google may process your information in the United States and other countries where it
-operates. Our database is hosted in [Firestore location, e.g. `eur3 (Europe)`]. Where
+operates, including in our database's hosting location. Where
 information is transferred out of the UK or EEA, Google relies on safeguards such as the
 European Commission's Standard Contractual Clauses and the UK International Data Transfer
 Addendum.
@@ -145,8 +140,8 @@ Addendum.
 - **Account information, spaces, tasks and settings** are kept while you have an account.
   Tasks you delete in the app are removed from our database. When you delete your account
   in the app, its data is deleted immediately. If you ask us by email, we delete it within
-  [30] days.
-- **Analytics data** is kept for [2 / 14] months, then deleted automatically, in line with
+  30 days.
+- **Analytics data** is kept for 2 months, then deleted automatically, in line with
   our Google Analytics data retention setting.
 - Backups or logs held by our providers may keep information for a limited further period
   before it is overwritten.
@@ -171,9 +166,9 @@ This can't be undone. If deletion can't finish (for example because you're offli
 nothing is deleted and your account stays as it was, so you can try again.
 
 If you can no longer use the app, you can ask us to delete your account instead by
-emailing **[contact email]** from the email address on your account. See
+emailing **hello@dotodesigns.co.uk** from the email address on your account. See
 [Delete your Doto account](account-deletion.html) for details. We will delete your account
-and its data within [30] days and confirm when it's done.
+and its data within 30 days and confirm when it's done.
 
 Analytics data is not linked to your account, so it isn't deleted along with your
 account. It expires automatically as described in
@@ -193,7 +188,7 @@ Depending on where you live, you may have the right to:
 - receive your information in a portable format;
 - withdraw consent, where we rely on it.
 
-To exercise any of these rights, contact us at **[contact email]**. We will respond within
+To exercise any of these rights, contact us at **hello@dotodesigns.co.uk**. We will respond within
 one month. If you're in the UK or EEA, you also have the right to complain to your data
 protection authority — in the UK, the Information Commissioner's Office
 (<https://ico.org.uk>).
@@ -211,7 +206,7 @@ unique password and keep it private.
 
 ## Children
 
-Doto is not directed at children under 13 [or 16 in the EEA], and we don't knowingly collect
+Doto is not directed at children under 13 (or under 16 in the EEA), and we don't knowingly collect
 information from them. If you believe a child has given us information, contact us and we
 will delete it.
 
@@ -219,10 +214,9 @@ will delete it.
 
 We may update this policy from time to time. When we do, we'll change the effective date
 above, and for significant changes we'll let you know in the app or by email. The latest
-version is always available at [privacy policy URL].
+version is always available at <https://luke-shields.github.io/doto_public/privacy-policy.html>.
 
 ## Contact
 
-[Your name or business name]
-[Postal address, if required]
-Email: **[contact email]**
+Luke Shields, United Kingdom
+Email: **hello@dotodesigns.co.uk**
